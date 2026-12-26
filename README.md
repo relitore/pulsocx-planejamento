@@ -19,23 +19,23 @@ A PulsoCX é uma solução de IA generativa que transforma tickets, chats e e-ma
 Resume o produto em 9 blocos. Comece por Problema, depois Segmentos de clientes e Proposta de valor.
 [Abrir no Miro](https://miro.com/app/board/uXjVE__7kPM=/?share_link_id=556706011675)
 
-![Lean Canvas](print_1_canvas.png)
+![Lean Canvas](print_1_canvas.png.png)
 
 ### 2. Roadmap
 São 4 fases em 28 semanas, lidas da esquerda para a direita. O produto só avança quando o critério da fase é cumprido.
 [Abrir no Miro](https://miro.com/app/board/uXjVE__PUb0=/?share_link_id=959348471739)
 
-![Roadmap](print_2_roadmap.png)
+![Roadmap](print_2_roadmap.png.png)
 
 ### 3. Matriz de riscos
 Cada linha traz um risco, sua mitigação e o responsável. Vermelho indica nível alto, amarelo médio e verde baixo. Priorize os riscos com mais vermelho, como o R2.
 [Abrir no Miro](https://miro.com/app/board/uXjVE__G8QI=/?share_link_id=321283315990)
 
-![Matriz de riscos](print_3_riscos.png)
+![Matriz de riscos](print_3_riscos.png.png)
 
 ### 4. Documento de MVP
 Funcionalidades obrigatórias sustentam o fluxo principal. As importantes melhoram o uso e a qualidade. Os critérios de aceitação definem quando cada uma está pronta.
 [Abrir no Notion](https://app.notion.com/p/Documento-de-MVP-PulsoCX-4407228ff094808fa54cfc5029a597fb?source=copy_link)
 
-![MVP parte 1](print_4_mvp.png)
-![MVP parte 2](print_5_mvp.png)
+![MVP parte 1](print_4_mvp.png.png)
+![MVP parte 2](print_5_mvp.png.png)
