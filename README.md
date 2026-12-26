@@ -13,6 +13,10 @@ A PulsoCX é uma solução de IA generativa que transforma tickets, chats e e-ma
 4. **Roadmap:** validar antes de construir e só ampliar depois de comprovar o valor.
 5. **Riscos:** tratar privacidade e respostas erradas da IA desde o início, com anonimização e revisão humana.
 
+## Como os artefatos se conectam
+
+O Lean Canvas define o problema e a proposta de valor. O documento de MVP transforma a solução em funcionalidades, da F1 à F7. O roadmap mostra quando elas serão entregues. A matriz de riscos aponta o que pode impedir a entrega e quem responde por cada risco.
+
 ## Artefatos e como interpretar
 
 ### 1. Lean Canvas
